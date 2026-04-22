@@ -77,20 +77,26 @@ export function Footer() {
 
         <div className="mt-10 pt-6 border-t border-white/[0.04] flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
           <span className="text-[11px] text-white/15 font-mono">
-            &copy; 2024 MartianoWeb. Tous droits reserves.
+            &copy; 2026 MartianoWeb. Tous droits réservés.
           </span>
           <div className="flex items-center gap-4">
             <a
-              href="#"
+              href="/mentions-legales"
               className="text-[11px] text-white/15 hover:text-white/30 transition-colors"
             >
-              Mentions legales
+              Mentions légales
             </a>
             <a
-              href="#"
+              href="/politique-de-confidentialite"
               className="text-[11px] text-white/15 hover:text-white/30 transition-colors"
             >
-              Politique de confidentialite
+              Politique de confidentialité
+            </a>
+            <a
+              href="/cgv"
+              className="text-[11px] text-white/15 hover:text-white/30 transition-colors"
+            >
+              CGV
             </a>
           </div>
         </div>

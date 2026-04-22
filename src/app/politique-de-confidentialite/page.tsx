@@ -1,0 +1,198 @@
+"use client"
+
+import { motion } from "framer-motion"
+import Link from "next/link"
+import { ArrowLeft } from "@phosphor-icons/react"
+
+export default function PolitiqueConfidentialite() {
+  return (
+    <div className="min-h-screen bg-[#050505] py-20 px-4 relative">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-emerald-500/[0.02] rounded-full blur-[120px] pointer-events-none" />
+
+      <motion.div
+        initial={{ opacity: 0, y: 24, filter: "blur(8px)" }}
+        animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+        transition={{ duration: 0.8, ease: [0.32, 0.72, 0, 1] }}
+        className="relative z-10 max-w-3xl mx-auto"
+      >
+        <Link
+          href="/"
+          className="inline-flex items-center gap-2 text-xs text-white/30 hover:text-white/60 transition-colors mb-10"
+        >
+          <ArrowLeft weight="bold" className="size-3.5" />
+          Retour à l&apos;accueil
+        </Link>
+
+        <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white mb-2">
+          Politique de confidentialité
+        </h1>
+        <p className="text-sm text-white/25 mb-12 font-mono">
+          Dernière mise à jour : 22 avril 2026
+        </p>
+
+        <div className="space-y-10 text-sm text-white/40 leading-relaxed">
+          {/* Responsable */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              1. Responsable du traitement
+            </h2>
+            <div className="space-y-1.5">
+              <p>Le responsable du traitement des données personnelles est :</p>
+              <p className="text-white/60 font-medium">Axel Martin — MartianoWeb</p>
+              <p>4 Rue des Fleurs, 57300 Hagondange, France</p>
+              <p>
+                Email :{" "}
+                <a href="mailto:Martianoweb@outlook.fr" className="text-emerald-400/60 hover:text-emerald-400 transition-colors">
+                  Martianoweb@outlook.fr
+                </a>
+              </p>
+            </div>
+          </section>
+
+          {/* Données collectées */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              2. Données collectées
+            </h2>
+            <p className="mb-3">
+              Dans le cadre de son activité, MartianoWeb est amenée à collecter
+              les données personnelles suivantes :
+            </p>
+            <ul className="list-disc list-inside space-y-1.5 text-white/35">
+              <li>
+                <span className="text-white/50">Formulaire de contact / demande de devis :</span>{" "}
+                nom, prénom, adresse email, numéro de téléphone, message
+              </li>
+              <li>
+                <span className="text-white/50">Espace client :</span>{" "}
+                nom, prénom, adresse email, informations relatives à l&apos;abonnement
+              </li>
+              <li>
+                <span className="text-white/50">Facturation :</span>{" "}
+                nom, prénom, adresse postale, adresse email
+              </li>
+            </ul>
+          </section>
+
+          {/* Finalités */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              3. Finalités du traitement
+            </h2>
+            <ul className="list-disc list-inside space-y-1.5 text-white/35">
+              <li>Répondre aux demandes de devis et de contact</li>
+              <li>Gestion de la relation client et suivi des projets</li>
+              <li>Gestion des abonnements et de la facturation</li>
+              <li>Communication relative aux services souscrits</li>
+            </ul>
+          </section>
+
+          {/* Base légale */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              4. Base légale
+            </h2>
+            <p>
+              Le traitement des données repose sur l&apos;exécution d&apos;un contrat
+              (article 6.1.b du RGPD) et sur le consentement de l&apos;utilisateur
+              (article 6.1.a du RGPD) lorsqu&apos;il remplit un formulaire de contact.
+            </p>
+          </section>
+
+          {/* Durée de conservation */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              5. Durée de conservation
+            </h2>
+            <ul className="list-disc list-inside space-y-1.5 text-white/35">
+              <li>
+                <span className="text-white/50">Données de contact :</span>{" "}
+                3 ans à compter du dernier échange
+              </li>
+              <li>
+                <span className="text-white/50">Données clients :</span>{" "}
+                durée de la relation contractuelle + 5 ans (obligations comptables)
+              </li>
+              <li>
+                <span className="text-white/50">Données de facturation :</span>{" "}
+                10 ans (obligation légale)
+              </li>
+            </ul>
+          </section>
+
+          {/* Destinataires */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              6. Destinataires des données
+            </h2>
+            <p>
+              Les données personnelles sont destinées exclusivement à Axel Martin (MartianoWeb).
+              Elles ne sont en aucun cas cédées, vendues ou louées à des tiers.
+              Seul l&apos;hébergeur (Vercel Inc.) peut avoir accès aux données dans le cadre
+              technique de l&apos;hébergement du site.
+            </p>
+          </section>
+
+          {/* Droits */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              7. Vos droits
+            </h2>
+            <p className="mb-3">
+              Conformément au Règlement Général sur la Protection des Données (RGPD)
+              et à la loi Informatique et Libertés, vous disposez des droits suivants :
+            </p>
+            <ul className="list-disc list-inside space-y-1.5 text-white/35">
+              <li>Droit d&apos;accès à vos données personnelles</li>
+              <li>Droit de rectification des données inexactes</li>
+              <li>Droit à l&apos;effacement de vos données</li>
+              <li>Droit à la limitation du traitement</li>
+              <li>Droit à la portabilité de vos données</li>
+              <li>Droit d&apos;opposition au traitement</li>
+            </ul>
+            <p className="mt-3">
+              Pour exercer ces droits, contactez-nous à{" "}
+              <a href="mailto:Martianoweb@outlook.fr" className="text-emerald-400/60 hover:text-emerald-400 transition-colors">
+                Martianoweb@outlook.fr
+              </a>
+              . Nous répondrons dans un délai de 30 jours.
+            </p>
+            <p className="mt-3">
+              Vous pouvez également introduire une réclamation auprès de la CNIL :{" "}
+              <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer" className="text-emerald-400/60 hover:text-emerald-400 transition-colors">
+                www.cnil.fr
+              </a>
+            </p>
+          </section>
+
+          {/* Cookies */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              8. Cookies
+            </h2>
+            <p>
+              Le site martianoweb.fr utilise uniquement des cookies strictement
+              nécessaires au fonctionnement du site. Aucun cookie de tracking,
+              publicitaire ou analytique n&apos;est utilisé. Aucun consentement
+              n&apos;est donc requis pour ces cookies conformément à la directive
+              ePrivacy.
+            </p>
+          </section>
+
+          {/* Sécurité */}
+          <section>
+            <h2 className="text-base font-semibold text-white/80 mb-4">
+              9. Sécurité
+            </h2>
+            <p>
+              MartianoWeb met en œuvre les mesures techniques et organisationnelles
+              appropriées pour protéger vos données personnelles contre la
+              destruction, la perte, l&apos;altération ou la divulgation non autorisée.
+              Le site est servi en HTTPS pour garantir le chiffrement des échanges.
+            </p>
+          </section>
+        </div>
+      </motion.div>
+    </div>
+  )
+}
