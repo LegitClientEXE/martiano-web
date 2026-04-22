@@ -15,7 +15,7 @@ export function Footer() {
               </span>
             </div>
             <p className="text-xs text-white/25 leading-relaxed max-w-[35ch]">
-              Sites web professionnels livres en 24h.
+              Sites web professionnels livres en 48h.
               Conception, developpement et hebergement.
             </p>
           </div>

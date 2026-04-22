@@ -14,7 +14,7 @@ import {
 const features = [
   {
     icon: Lightning,
-    title: "Livraison en 24h",
+    title: "Livraison en 48h",
     description:
       "Votre site est en ligne en une journee. Pas de devis interminables, pas de semaines d'attente.",
     accent: "bg-emerald-500/10 text-emerald-400",
@@ -51,7 +51,7 @@ const features = [
     icon: Headset,
     title: "Support reactif",
     description:
-      "Une question, une modification ? Reponse sous 24h. Vous n'etes jamais seul apres la livraison.",
+      "Une question, une modification ? Reponse sous 48h. Vous n'etes jamais seul apres la livraison.",
     accent: "bg-emerald-500/10 text-emerald-400",
   },
 ]

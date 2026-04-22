@@ -37,7 +37,7 @@ export function Hero() {
             >
               Votre site en ligne
               <br />
-              <span className="text-emerald-400">en 24 heures.</span>
+              <span className="text-emerald-400">en 48 heures.</span>
             </motion.h1>
 
             <motion.p
@@ -100,7 +100,7 @@ export function Hero() {
                     <span className="text-xl font-bold text-white/30">EUR</span>
                   </div>
                   <p className="text-xs text-white/30 mt-2 max-w-[35ch]">
-                    Site web professionnel complet, concu et livre en 24h.
+                    Site web professionnel complet, concu et livre en 48h.
                     Le tarif final depend de la complexite du projet.
                   </p>
                 </div>
@@ -110,7 +110,7 @@ export function Hero() {
                     "Design sur-mesure",
                     "Responsive tous ecrans",
                     "Optimise SEO",
-                    "Livraison en 24h",
+                    "Livraison en 48h",
                   ].map((item) => (
                     <div key={item} className="flex items-center gap-2.5">
                       <Check weight="bold" className="size-3.5 text-emerald-400 shrink-0" />

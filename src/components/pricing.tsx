@@ -10,7 +10,7 @@ const creation = [
   "Formulaire de contact fonctionnel",
   "Optimisation SEO de base",
   "Integration Google Analytics",
-  "Livraison en 24h garantie",
+  "Livraison en 48h garantie",
   "2 rounds de revisions inclus",
 ]
 
@@ -19,7 +19,7 @@ const abonnement = [
   "Certificat SSL inclus",
   "Sauvegardes automatiques quotidiennes",
   "Monitoring et maintenance 24/7",
-  "Support prioritaire sous 24h",
+  "Support prioritaire sous 48h",
   "Mises a jour de securite",
   "Nom de domaine inclus (1re annee)",
   "Statistiques de trafic",
@@ -75,7 +75,7 @@ export function Pricing() {
                   </div>
                 </div>
                 <p className="text-sm text-white/40 leading-relaxed max-w-[38ch]">
-                  Votre site concu et livre en 24h, puis hebergement, maintenance
+                  Votre site concu et livre en 48h, puis hebergement, maintenance
                   et support inclus chaque mois.
                 </p>
               </div>

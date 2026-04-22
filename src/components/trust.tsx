@@ -3,7 +3,7 @@
 import { motion } from "framer-motion"
 
 const stats = [
-  { value: "24h", label: "Delai de livraison moyen" },
+  { value: "48h", label: "Delai de livraison moyen" },
   { value: "143", label: "Sites livres depuis 2023" },
   { value: "98.7%", label: "Clients satisfaits" },
   { value: "<4h", label: "Temps de reponse support" },
@@ -19,7 +19,7 @@ const testimonials = [
   },
   {
     quote:
-      "J'ai compare avec trois agences classiques. MartianoWeb a livre en 24h ce que les autres estimaient a 3 semaines.",
+      "J'ai compare avec trois agences classiques. MartianoWeb a livre en 48h ce que les autres estimaient a 3 semaines.",
     name: "Thomas Wielgosz",
     role: "Gerant, Wielgosz Consulting",
     avatar: "TW",

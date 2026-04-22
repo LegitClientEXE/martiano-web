@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "MartianoWeb — Votre site en ligne en 24h",
+  title: "MartianoWeb — Votre site en ligne en 48h",
   description:
-    "Sites web professionnels, rapides et sur-mesure. 500\u20ac tout compris, livr\u00e9 en 24 heures. H\u00e9bergement et maintenance inclus pour 49\u20ac/mois.",
+    "Sites web professionnels, rapides et sur-mesure. 500\u20ac tout compris, livr\u00e9 en 48 heures. H\u00e9bergement et maintenance inclus pour 49\u20ac/mois.",
   openGraph: {
-    title: "MartianoWeb — Votre site en ligne en 24h",
+    title: "MartianoWeb — Votre site en ligne en 48h",
     description:
       "Sites web professionnels, rapides et sur-mesure. 500\u20ac tout compris.",
     type: "website",

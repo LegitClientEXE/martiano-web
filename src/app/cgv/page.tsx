@@ -105,7 +105,7 @@ export default function CGV() {
             </h2>
             <p>
               MartianoWeb s&apos;engage à livrer le site internet dans un délai de
-              <span className="text-white/60 font-medium"> 24 heures</span> à compter
+              <span className="text-white/60 font-medium"> 48 heures</span> à compter
               de la validation du brief et de la réception du paiement, sauf mention
               contraire sur le devis pour les projets de complexité particulière.
             </p>
