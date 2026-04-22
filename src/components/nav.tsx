@@ -8,7 +8,7 @@ const navLinks = [
   { label: "Services", href: "#services" },
   { label: "Tarif", href: "#pricing" },
   { label: "Processus", href: "#process" },
-  { label: "Connexion", href: "#login" },
+  { label: "Contact", href: "#contact" },
 ]
 
 export function Nav() {

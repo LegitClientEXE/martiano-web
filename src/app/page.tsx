@@ -4,7 +4,6 @@ import { Features } from "@/components/features"
 import { Pricing } from "@/components/pricing"
 import { Process } from "@/components/process"
 import { Trust } from "@/components/trust"
-import { LoginSection } from "@/components/login-section"
 import { Footer } from "@/components/footer"
 import { SectionDivider } from "@/components/section-divider"
 
@@ -23,8 +22,6 @@ export default function Home() {
           <Process />
           <SectionDivider />
           <Trust />
-          <SectionDivider />
-          <LoginSection />
         </div>
       </main>
       <Footer />

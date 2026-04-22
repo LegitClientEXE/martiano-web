@@ -44,10 +44,10 @@ export function Footer() {
                 Processus
               </a>
               <a
-                href="#login"
+                href="#contact"
                 className="text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
               >
-                Connexion
+                Contact
               </a>
             </div>
           </div>
