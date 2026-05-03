@@ -1,100 +1,111 @@
 "use client"
 
-import { Planet, Envelope, Phone } from "@phosphor-icons/react"
+import Link from "next/link"
+import { motion } from "framer-motion"
+
+const navLinks = [
+  { href: "/#services", label: "Services" },
+  { href: "/#tarifs", label: "Tarifs" },
+  { href: "/#process", label: "Process" },
+  { href: "/devis", label: "Devis" },
+]
+
+const legalLinks = [
+  { href: "/mentions-legales", label: "Mentions légales" },
+  { href: "/politique-de-confidentialite", label: "Confidentialité" },
+  { href: "/cgv", label: "CGV" },
+]
 
 export function Footer() {
   return (
-    <footer className="relative z-10 border-t border-white/[0.06] py-12">
-      <div className="max-w-[1400px] mx-auto px-4 md:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6">
-          <div>
-            <div className="flex items-center gap-2 mb-4">
-              <Planet weight="duotone" className="size-5 text-emerald-400" />
-              <span className="text-sm font-semibold tracking-tight text-white">
+    <motion.footer
+      initial={{ opacity: 0, y: 32 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-100px" }}
+      transition={{ duration: 0.8, ease: [0.32, 0.72, 0, 1] }}
+      className="relative z-10 border-t border-cyan-200/[0.06] mt-32"
+    >
+      <div className="max-w-6xl mx-auto px-6 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
+          <div className="md:col-span-5 space-y-4">
+            <Link href="/" className="inline-flex items-center gap-2">
+              <span className="size-2 rounded-full bg-gradient-to-br from-cyan-300 to-orange-400" />
+              <span className="text-white font-semibold tracking-tight">
                 MartianoWeb
               </span>
-            </div>
-            <p className="text-xs text-white/25 leading-relaxed max-w-[35ch]">
-              Sites web professionnels livres en 24h.
-              Conception, developpement et hebergement.
+            </Link>
+            <p className="text-sm text-white/45 leading-relaxed max-w-sm">
+              Sites web sur mesure, livrés en 48h. Du code propre, des
+              performances réelles, et zéro template recyclé.
+            </p>
+            <p className="text-xs text-white/25 font-mono pt-2">
+              Hagondange · 4 rue des Fleurs
             </p>
           </div>
 
-          <div>
-            <span className="text-[10px] uppercase tracking-[0.15em] font-medium text-white/25 mb-3 block font-mono">
+          <div className="md:col-span-3 space-y-3">
+            <p className="text-[10px] uppercase tracking-[0.2em] text-cyan-200/45 font-medium">
               Navigation
-            </span>
-            <div className="flex flex-col gap-2">
-              <a
-                href="#services"
-                className="text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
-              >
-                Services
-              </a>
-              <a
-                href="#pricing"
-                className="text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
-              >
-                Tarif
-              </a>
-              <a
-                href="#process"
-                className="text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
-              >
-                Processus
-              </a>
-              <a
-                href="#login"
-                className="text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
-              >
-                Connexion
-              </a>
-            </div>
+            </p>
+            <ul className="space-y-2">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-white/55 hover:text-cyan-100 transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
-          <div>
-            <span className="text-[10px] uppercase tracking-[0.15em] font-medium text-white/25 mb-3 block font-mono">
+          <div className="md:col-span-2 space-y-3">
+            <p className="text-[10px] uppercase tracking-[0.2em] text-cyan-200/45 font-medium">
+              Légal
+            </p>
+            <ul className="space-y-2">
+              {legalLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-white/55 hover:text-cyan-100 transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="md:col-span-2 space-y-3">
+            <p className="text-[10px] uppercase tracking-[0.2em] text-cyan-200/45 font-medium">
               Contact
-            </span>
-            <div className="flex flex-col gap-3">
-              <a
-                href="mailto:Martianoweb@outlook.fr"
-                className="flex items-center gap-2 text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
-              >
-                <Envelope weight="regular" className="size-3.5 text-emerald-400/60" />
-                Martianoweb@outlook.fr
-              </a>
-              <a
-                href="tel:+352661783512"
-                className="flex items-center gap-2 text-xs text-white/30 hover:text-white/60 transition-colors duration-300"
-              >
-                <Phone weight="regular" className="size-3.5 text-emerald-400/60" />
-                +352 661 783 512
-              </a>
-            </div>
+            </p>
+            <ul className="space-y-2">
+              <li>
+                <a
+                  href="mailto:Martianoweb@outlook.fr"
+                  className="text-sm text-white/55 hover:text-cyan-100 transition-colors break-all"
+                >
+                  Martianoweb@outlook.fr
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
 
-        <div className="mt-10 pt-6 border-t border-white/[0.04] flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
-          <span className="text-[11px] text-white/15 font-mono">
-            &copy; 2024 MartianoWeb. Tous droits reserves.
-          </span>
-          <div className="flex items-center gap-4">
-            <a
-              href="#"
-              className="text-[11px] text-white/15 hover:text-white/30 transition-colors"
-            >
-              Mentions legales
-            </a>
-            <a
-              href="#"
-              className="text-[11px] text-white/15 hover:text-white/30 transition-colors"
-            >
-              Politique de confidentialite
-            </a>
-          </div>
+        <div className="mt-12 pt-6 border-t border-cyan-200/[0.04] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <p className="text-[11px] text-white/25 font-mono">
+            © {new Date().getFullYear()} MartianoWeb · Axel Martin · SIRET 103
+            990 883 00011
+          </p>
+          <p className="text-[11px] text-white/25 font-mono">
+            Conçu et développé sur mesure
+          </p>
         </div>
       </div>
-    </footer>
+    </motion.footer>
   )
 }

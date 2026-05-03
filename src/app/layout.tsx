@@ -1,6 +1,12 @@
 import type { Metadata } from "next"
-import { Geist, Geist_Mono } from "next/font/google"
+import { Geist, Geist_Mono, Cormorant_Garamond } from "next/font/google"
 import "./globals.css"
+import { ShaderBackground } from "@/components/shader-background"
+import { PageTransition } from "@/components/page-transition"
+import { Nav } from "@/components/nav"
+import { Footer } from "@/components/footer"
+import { SmoothScroll } from "@/components/smooth-scroll"
+import { ScrollProgress } from "@/components/effects/scroll-progress"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -12,15 +18,31 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 })
 
+const cormorant = Cormorant_Garamond({
+  variable: "--font-cormorant",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+})
+
 export const metadata: Metadata = {
-  title: "MartianoWeb — Votre site en ligne en 24h",
+  metadataBase: new URL("https://www.martianoweb.fr"),
+  title: {
+    default: "MartianoWeb — Sites sur mesure livrés en 48h",
+    template: "%s · MartianoWeb",
+  },
   description:
-    "Sites web professionnels, rapides et sur-mesure. 500\u20ac tout compris, livr\u00e9 en 24 heures. H\u00e9bergement et maintenance inclus pour 49\u20ac/mois.",
+    "Création de sites internet sur mesure. À partir de 500 € (450 € + 49,99 €/mois). Livraison en 48h, hébergement et maintenance inclus.",
   openGraph: {
-    title: "MartianoWeb — Votre site en ligne en 24h",
+    title: "MartianoWeb — Sites sur mesure livrés en 48h",
     description:
-      "Sites web professionnels, rapides et sur-mesure. 500\u20ac tout compris.",
+      "Création de sites internet sur mesure. À partir de 500 € tout compris.",
     type: "website",
+    locale: "fr_FR",
+    url: "https://www.martianoweb.fr",
+    siteName: "MartianoWeb",
+  },
+  alternates: {
+    canonical: "/",
   },
 }
 
@@ -32,10 +54,18 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${geistSans.variable} ${geistMono.variable} dark antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${cormorant.variable} dark antialiased`}
     >
-      <body className="min-h-dvh flex flex-col bg-[#050505] text-white font-sans selection:bg-emerald-500/20 selection:text-emerald-200">
-        {children}
+      <body className="min-h-dvh bg-background text-foreground font-sans selection:bg-orange-400/25 selection:text-orange-100 overflow-x-hidden">
+        <SmoothScroll>
+          <ScrollProgress />
+          <ShaderBackground />
+          <Nav />
+          <PageTransition>
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </PageTransition>
+        </SmoothScroll>
       </body>
     </html>
   )
